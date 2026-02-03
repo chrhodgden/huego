@@ -1,0 +1,15 @@
+baseURL: https://dev.hodgden.net/
+languageCode: en-us
+title: Huego Theme Demo
+contentDir: content-demo
+params:
+  themeHue: 0
+  accentHue: 0
+  themeColorCheck: false
+  accentColorCheck: false
+  favicons:
+  - /img/favicon.png
+  - /img/favicon.svg
+taxonomies:
+  tag: tags
+  category: categories

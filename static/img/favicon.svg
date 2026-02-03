@@ -1,0 +1,22 @@
+<svg
+	width='100' height='100' viewbox='0 0 100 100'
+	xmlns='http://www.w3.org/2000/svg'
+	>
+	<style>
+		.H {
+			stroke-width: 10;
+			stroke: hsl(300, 100%, 50%);
+		}
+	</style>
+	
+	<rect 
+		x="0" y="0" 
+		width="100" height="100" 
+		fill="hsl(60, 100%, 0%)"
+		stroke="hsl(180, 100%, 50%)"
+		stroke-width="10"
+		/>
+	<path class='H' d='M25 15, 25 85'/>
+	<path class='H' d='M75 15, 75 85'/>
+	<path class='H' d='M25 50, 75 50'/>
+</svg>

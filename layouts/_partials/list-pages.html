@@ -1,0 +1,16 @@
+<ul>{{ range .Pages.ByDate }}
+	{{ $aboutCheck := eq ( eq $.Section "about" ) ( eq .Section "about" ) }}
+	{{ if and ( isset .Params "title" ) $aboutCheck }}
+		<li class="pages-iter-item"
+			{{ with merge .Site.Params .Params }}
+				{{ if .accentColorCheck }}
+					style="--instance-hue: {{ .accentHue }};"
+				{{ else if .themeColorCheck }}
+					style="--instance-hue: {{ .themeHue }};"
+				{{ end }}
+			{{ end }}
+			><a href="{{ .RelPermalink }}">{{ .Title }}</a>
+		</li>
+	{{ end }}
+{{ end }}</ul>
+

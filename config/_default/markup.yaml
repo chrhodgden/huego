@@ -1,0 +1,7 @@
+goldmark:
+  renderer:
+    headerLevelOffset: 0
+    unsafe: true
+highlight:
+  noClasses: false
+  guessSyntax: false

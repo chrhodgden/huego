@@ -1,0 +1,90 @@
+@import url('/css/chroma-root.css');
+
+/* Background */ .bg { }
+/* PreWrapper */ .chroma { }
+/* Other */ .chroma .x { color:var(--foreground-accent-color); }
+/* Error */ .chroma .err { color:var(--error-color); }
+/* CodeLine */ .chroma .cl { color:var(--foreground-accent-color); }
+/* Operator */ .chroma .o { color:var(--operator-color) }
+/* OperatorWord */ .chroma .ow { color:var(--operator-color);font-weight:bold }
+/* Punctuation */ .chroma .p { color:var(--operator-color); }
+/* TextWhitespace */ .chroma .w {  }
+/* Generic */ .chroma .g { color:var(--foreground-accent-color); }
+/* GenericDeleted */ .chroma .gd { color:var(--error-color); }
+/* GenericEmph */ .chroma .ge { font-style:italic }
+/* GenericError */ .chroma .gr { color:var(--error-color); }
+/* GenericHeading */ .chroma .gh { color:var(--foreground-accent-color);font-weight:bold }
+/* GenericInserted */ .chroma .gi { color:var(--foreground-accent-color); }
+/* GenericOutput */ .chroma .go { color:var(--foreground-accent-color); }
+/* GenericPrompt */ .chroma .gp { color:var(--foreground-accent-color);font-weight:bold }
+/* GenericStrong */ .chroma .gs { font-weight:bold }
+/* GenericSubheading */ .chroma .gu { color:var(--foreground-accent-color);font-weight:bold }
+/* GenericTraceback */ .chroma .gt { color:var(--foreground-accent-color); }
+/* GenericUnderline */ .chroma .gl { text-decoration:underline }
+/* Keyword */ .chroma .k { color:var(--keyword-color);font-weight:bold }
+/* KeywordConstant */ .chroma .kc { color:var(--keyword-color);font-weight:bold }
+/* KeywordDeclaration */ .chroma .kd { color:var(--keyword-color);font-weight:bold }
+/* KeywordNamespace */ .chroma .kn { color:var(--keyword-color);font-weight:bold }
+/* KeywordPseudo */ .chroma .kp { color:var(--keyword-color) }
+/* KeywordReserved */ .chroma .kr { color:var(--keyword-color);font-weight:bold }
+/* KeywordType */ .chroma .kt { color:var(--keyword-color) }
+/* Name */ .chroma .n { color:var(--name-color) }
+/* NameAttribute */ .chroma .na { color:var(--name-color) }
+/* NameBuiltin */ .chroma .nb { color:var(--name-color) }
+/* NameBuiltinPseudo */ .chroma .bp { color:var(--name-color) }
+/* NameClass */ .chroma .nc { color:var(--name-color);font-weight:bold }
+/* NameConstant */ .chroma .no { color:var(--name-color) }
+/* NameDecorator */ .chroma .nd { color:var(--name-color);font-weight:bold }
+/* NameEntity */ .chroma .ni { color:var(--name-color);font-weight:bold }
+/* NameException */ .chroma .ne { color:var(--name-color) }
+/* NameFunction */ .chroma .nf { color:var(--name-color) }
+/* NameFunctionMagic */ .chroma .fm { color:var(--name-color) }
+/* NameLabel */ .chroma .nl { color:var(--name-color);font-weight:bold }
+/* NameNamespace */ .chroma .nn { color:var(--name-color);font-weight:bold }
+/* NameOther */ .chroma .nx { color:var(--name-color) }
+/* NameProperty */ .chroma .py { color:var(--name-color) }
+/* NameTag */ .chroma .nt { color:var(--name-color);font-weight:bold }
+/* NameVariable */ .chroma .nv { color:var(--name-color) }
+/* NameVariableClass */ .chroma .vc { color:var(--name-color) }
+/* NameVariableGlobal */ .chroma .vg { color:var(--name-color) }
+/* NameVariableInstance */ .chroma .vi { color:var(--name-color) }
+/* NameVariableMagic */ .chroma .vm { color:var(--name-color) }
+/* Literal */ .chroma .l { color:var(--literal-color) }
+/* LiteralDate */ .chroma .ld { color:var(--literal-color) }
+/* LiteralString */ .chroma .s { color:var(--literal-color) }
+/* LiteralStringAffix */ .chroma .sa { color:var(--literal-color) }
+/* LiteralStringBacktick */ .chroma .sb { color:var(--literal-color) }
+/* LiteralStringChar */ .chroma .sc { color:var(--literal-color) }
+/* LiteralStringDelimiter */ .chroma .dl { color:var(--literal-color) }
+/* LiteralStringDoc */ .chroma .sd { color:var(--literal-color);font-style:italic }
+/* LiteralStringDouble */ .chroma .s2 { color:var(--literal-color) }
+/* LiteralStringEscape */ .chroma .se { color:var(--literal-color);font-weight:bold }
+/* LiteralStringHeredoc */ .chroma .sh { color:var(--literal-color) }
+/* LiteralStringInterpol */ .chroma .si { color:var(--literal-color) }
+/* LiteralStringOther */ .chroma .sx { color:var(--literal-color) }
+/* LiteralStringRegex */ .chroma .sr { color:var(--literal-color) }
+/* LiteralStringSingle */ .chroma .s1 { color:var(--literal-color) }
+/* LiteralStringSymbol */ .chroma .ss { color:var(--literal-color) }
+/* LiteralNumber */ .chroma .m { color:var(--literal-color) }
+/* LiteralNumberBin */ .chroma .mb { color:var(--literal-color) }
+/* LiteralNumberFloat */ .chroma .mf { color:var(--literal-color) }
+/* LiteralNumberHex */ .chroma .mh { color:var(--literal-color) }
+/* LiteralNumberInteger */ .chroma .mi { color:var(--literal-color) }
+/* LiteralNumberIntegerLong */ .chroma .il { color:var(--literal-color) }
+/* LiteralNumberOct */ .chroma .mo { color:var(--literal-color) }
+/* Comment */ .chroma .c { color:var(--comment-color);font-style:italic }
+/* CommentHashbang */ .chroma .ch { color:var(--comment-color);font-style:italic }
+/* CommentMultiline */ .chroma .cm { color:var(--comment-color);font-style:italic }
+/* CommentSingle */ .chroma .c1 { color:var(--comment-color);font-style:italic }
+/* CommentSpecial */ .chroma .cs { color:var(--comment-color) }
+/* CommentPreproc */ .chroma .cp { color:var(--comment-color) }
+/* CommentPreprocFile */ .chroma .cpf { color:var(--comment-color) }
+
+/*Line indicators are a whole different animal as they include structural-layout formatting*/
+/* LineLink */ .chroma .lnlinks { outline:none;text-decoration:none;color:inherit }
+/* LineTableTD */ .chroma .lntd { vertical-align:top;padding:0;margin:0;border:0; }
+/* LineTable */ .chroma .lntable { border-spacing:0;padding:0;margin:0;border:0; }
+/* LineHighlight */ .chroma .hl { background-color:#d8d8d8 }
+/* LineNumbersTable */ .chroma .lnt { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f }
+/* LineNumbers */ .chroma .ln { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f }
+/* Line */ .chroma .line { display:flex; }
