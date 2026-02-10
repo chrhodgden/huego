@@ -2,6 +2,7 @@ goldmark:
   renderer:
     headerLevelOffset: 0
     unsafe: true
+    hardWraps: true
 highlight:
   noClasses: false
   guessSyntax: false
